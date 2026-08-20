@@ -1,0 +1,16 @@
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+chroma_db/
+data/resumes/
+
+.streamlit/
+
+.idea/
+.vscode/
+
+*.db
+notes.txt
